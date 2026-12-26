@@ -33,8 +33,4 @@ h2 { margin-bottom: .5rem; font-size: 1.0625rem; line-height: 1.4; font-weight: 
 section p + p { margin-top: .75rem; }
 section p { color: var(--text); }
 footer { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .9375rem; }
-footer > a, summary { display: block; padding: .7rem 0; }
-summary { color: var(--link); cursor: pointer; }
-.languages { columns: 9rem; padding: .25rem 0 1rem; }
-.languages a { display: block; padding: .5rem 0; break-inside: avoid; }
-.languages [aria-current] { color: var(--text); font-weight: 600; }
+footer a { display: block; padding: .7rem 0; }
