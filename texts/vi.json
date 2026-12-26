@@ -1,0 +1,94 @@
+{
+  "language": "Tiếng Việt",
+  "direction": "ltr",
+  "app": "Quốc gia đã đến: bản đồ",
+  "languages": "Ngôn ngữ",
+  "support": "Hỗ trợ",
+  "policy": "Chính sách quyền riêng tư",
+  "date": "Có hiệu lực từ ngày 26 tháng 12 năm 2026",
+  "lead": "Ứng dụng không thu thập bất cứ điều gì về bạn.",
+  "intro": "Quốc gia, chuyến đi và ghi chú của bạn nằm lại trên iPhone của bạn. Không có tài khoản, không quảng cáo, không theo dõi, và chúng tôi không có máy chủ nào có thể nhận dữ liệu của bạn.",
+  "translation": "Đây là bản dịch. Nếu có khác biệt so với bản tiếng Anh, bản tiếng Anh được áp dụng.",
+  "policy_sections": [
+    [
+      "Ảnh",
+      [
+        "Nếu bạn cho phép, ứng dụng đọc địa điểm và ngày của ảnh và video để gợi ý quốc gia, thành phố và chuyến đi. Việc này diễn ra ngay trên iPhone của bạn. Không có gì được tải lên, và ứng dụng không mở chính những bức ảnh đó.",
+        "Thẻ bạn lưu sẽ vào thư viện ảnh của bạn. Bạn có thể thay đổi hoặc thu hồi quyền truy cập bất cứ lúc nào trong Cài đặt trên iPhone."
+      ]
+    ],
+    [
+      "Lưu trữ và chia sẻ",
+      [
+        "Những gì bạn lưu nằm trên iPhone của bạn và trong các bản sao lưu bạn tạo. Tệp và thẻ chỉ rời khỏi ứng dụng khi bạn gửi hoặc lưu chúng. Nếu bạn chọn iCloud, Apple lưu bản sao theo chính sách quyền riêng tư của Apple, và chúng tôi không thể mở bản sao đó.",
+        "Tiện ích và thông báo được chuẩn bị trên iPhone của bạn. Thông báo là không bắt buộc."
+      ]
+    ],
+    [
+      "Xóa dữ liệu",
+      [
+        "“Xóa toàn bộ dữ liệu” trong phần cài đặt của ứng dụng sẽ xóa quốc gia, chuyến đi và ghi chú của bạn. Khi bạn xóa ứng dụng, mọi thứ ứng dụng đã lưu trên iPhone cũng bị xóa. Các bản sao lưu và tệp bạn đã xuất vẫn còn cho đến khi bạn xóa chúng."
+      ]
+    ],
+    [
+      "Bên thứ ba",
+      [
+        "Ứng dụng không chứa dịch vụ quảng cáo hay phân tích nào. Chúng tôi không bán hoặc chia sẻ dữ liệu về bạn.",
+        "Apple cho chúng tôi xem các số liệu tổng hợp của App Store, chẳng hạn như số lượt tải về. Nếu bạn chia sẻ dữ liệu phân tích với nhà phát triển trong phần cài đặt của iPhone, Apple cũng có thể gửi cho chúng tôi các báo cáo sự cố không cho biết bạn là ai.",
+        "Trang web này không đặt cookie và không đếm lượt truy cập. Trang được lưu trữ trên GitHub Pages, và GitHub có thể ghi lại dữ liệu kỹ thuật như địa chỉ IP theo tuyên bố về quyền riêng tư của GitHub."
+      ]
+    ],
+    [
+      "Nếu bạn viết cho chúng tôi",
+      [
+        "Chúng tôi nhận được địa chỉ email và tin nhắn của bạn, và chỉ dùng chúng để trả lời. Tin nhắn được xử lý qua Google, nhà cung cấp dịch vụ email của chúng tôi. Nếu bạn yêu cầu, chúng tôi sẽ cho bạn biết mình đang giữ những gì, sửa hoặc xóa dữ liệu đó."
+      ]
+    ],
+    [
+      "Trẻ em",
+      [
+        "Ứng dụng không thu thập dữ liệu cá nhân của bất kỳ ai, kể cả trẻ em."
+      ]
+    ],
+    [
+      "Thay đổi",
+      [
+        "Nếu ứng dụng bắt đầu xử lý dữ liệu theo cách khác, chúng tôi sẽ cập nhật trang này và ngày hiệu lực trước."
+      ]
+    ],
+    [
+      "Liên hệ",
+      [
+        "Anton Aliokhna"
+      ]
+    ]
+  ],
+  "help_title": "Chúng tôi có thể giúp gì cho bạn?",
+  "help_intro": "Hãy viết cho chúng tôi, chúng tôi thường trả lời trong vài ngày. Cho chúng tôi biết kiểu máy iPhone và phiên bản iOS của bạn để dễ tìm ra nguyên nhân hơn.",
+  "questions": [
+    [
+      "Làm thế nào để chuyển dữ liệu sang iPhone mới?",
+      "Khi thiết lập iPhone mới, hãy chuyển dữ liệu từ iPhone cũ hoặc khôi phục bản sao lưu iCloud của máy cũ. Hoặc mở “Cài đặt”, “Bản sao lưu” trong ứng dụng, lưu một bản sao vào iCloud Drive rồi khôi phục từ bản đó trên iPhone mới."
+    ],
+    [
+      "Quét ảnh bị sót một quốc gia",
+      "Chỉ tìm được những ảnh có lưu địa điểm. Nếu bạn chỉ cho phép truy cập các ảnh đã chọn, ứng dụng chỉ thấy những ảnh đó. Bạn có thể tự thêm bất kỳ quốc gia nào."
+    ],
+    [
+      "Quét ảnh tìm ra sai quốc gia",
+      "Ảnh do người khác gửi có thể chứa vị trí của họ. Hãy xóa lượt ghé đó hoặc sửa ngày."
+    ],
+    [
+      "Có bao nhiêu quốc gia?",
+      "Bạn tự chọn: 193, 195 hoặc mọi nơi trong danh sách. Mở “Cài đặt”, “Quốc gia” trong ứng dụng. Tổng số, tỷ lệ phần trăm và tiện ích sẽ theo lựa chọn của bạn."
+    ],
+    [
+      "Làm thế nào để xóa tất cả?",
+      "Mở “Cài đặt”, “Xóa toàn bộ dữ liệu” trong ứng dụng. Thao tác này không thể hoàn tác, vì vậy hãy lưu một bản sao trước nếu bạn có thể cần đến."
+    ],
+    [
+      "Ứng dụng có giá bao nhiêu?",
+      "Ứng dụng miễn phí. Không có mục mua nào trong ứng dụng."
+    ]
+  ]
+}

@@ -64,7 +64,7 @@
     ]
   ],
   "help_title": "How can we help?",
-  "help_intro": "Write to us, and we usually answer within a few days. Tell us your iPhone model and iOS version, they help us find the cause.",
+  "help_intro": "Write to us. We usually answer within a few days. Tell us your iPhone model and iOS version: they help us find the cause.",
   "questions": [
     [
       "How do I move my data to a new iPhone?",
@@ -75,7 +75,7 @@
       "Only photos with a saved place can be found. If you gave access to selected photos, the app sees only those. You can add any country by hand."
     ],
     [
-      "The photo scan found a wrong country",
+      "The photo scan found the wrong country",
       "A photo sent by someone else can carry their location. Delete the visit or correct its dates."
     ],
     [
@@ -84,7 +84,7 @@
     ],
     [
       "How do I delete everything?",
-      "Open Settings, Erase all data in the app. This can’t be undone, so save a copy first if you may need it."
+      "In the app, open Settings, Erase all data. This can’t be undone, so save a copy first if you might need it."
     ],
     [
       "How much does it cost?",

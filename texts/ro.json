@@ -1,0 +1,94 @@
+{
+  "language": "Română",
+  "direction": "ltr",
+  "app": "Țări vizitate: harta mea",
+  "languages": "Limbi",
+  "support": "Asistență",
+  "policy": "Politica de confidențialitate",
+  "date": "În vigoare din 26 decembrie 2026",
+  "lead": "Aplicația nu colectează nimic despre tine.",
+  "intro": "Țările, călătoriile și notele tale rămân pe iPhone-ul tău. Nu există cont, reclame sau urmărire, iar noi nu avem niciun server care ar putea primi datele tale.",
+  "translation": "Aceasta este o traducere. Dacă diferă de textul în engleză, se aplică textul în engleză.",
+  "policy_sections": [
+    [
+      "Poze",
+      [
+        "Dacă îi permiți, aplicația citește locul și data pozelor și ale videoclipurilor tale ca să-ți propună țări, orașe și călătorii. Totul se întâmplă pe iPhone-ul tău. Nu se încarcă nimic, iar imaginile în sine nu sunt deschise.",
+        "Imaginea cu harta pe care o salvezi ajunge în biblioteca ta foto. Poți schimba sau retrage accesul oricând din Configurări, pe iPhone-ul tău."
+      ]
+    ],
+    [
+      "Stocare și partajare",
+      [
+        "Ce salvezi se păstrează pe iPhone-ul tău și în copiile de rezervă pe care le faci. Fișierele și imaginile părăsesc aplicația doar când le trimiți sau le salvezi. Dacă alegi iCloud, Apple păstrează copia conform propriei politici de confidențialitate, iar noi nu o putem deschide.",
+        "Widgeturile și notificările sunt pregătite pe iPhone-ul tău. Notificările sunt opționale."
+      ]
+    ],
+    [
+      "Ștergere",
+      [
+        "„Șterge toate datele” din configurările aplicației șterge țările, călătoriile și notele tale. Dacă ștergi aplicația, dispare tot ce a stocat ea pe iPhone. Copiile de rezervă și fișierele exportate rămân până când le ștergi tu."
+      ]
+    ],
+    [
+      "Terți",
+      [
+        "Aplicația nu conține servicii de publicitate sau de analiză. Nu vindem și nu transmitem date despre tine.",
+        "Apple ne arată totaluri din App Store, de exemplu numărul de descărcări. Dacă ai ales în configurările iPhone-ului să partajezi datele de analiză cu dezvoltatorii, Apple ne poate trimite și rapoarte de blocare a aplicației care nu te identifică.",
+        "Acest site nu folosește cookie-uri și nu numără vizitele. Este găzduit pe GitHub Pages, iar GitHub poate înregistra date tehnice, cum ar fi adresele IP, conform propriei declarații de confidențialitate."
+      ]
+    ],
+    [
+      "Dacă ne scrii",
+      [
+        "Primim adresa ta de e-mail și mesajul tău și le folosim doar ca să-ți răspundem. Mesajul trece prin furnizorul nostru de e-mail, Google. Dacă ne ceri, îți spunem ce date avem, le corectăm sau le ștergem."
+      ]
+    ],
+    [
+      "Copii",
+      [
+        "Aplicația nu colectează date personale de la nimeni, nici de la copii."
+      ]
+    ],
+    [
+      "Modificări",
+      [
+        "Dacă aplicația va începe să trateze datele altfel, vom actualiza mai întâi această pagină și data ei."
+      ]
+    ],
+    [
+      "Contact",
+      [
+        "Anton Aliokhna"
+      ]
+    ]
+  ],
+  "help_title": "Cu ce te putem ajuta?",
+  "help_intro": "Scrie-ne; de obicei răspundem în câteva zile. Spune-ne ce model de iPhone și ce versiune de iOS ai: ne ajută să găsim cauza.",
+  "questions": [
+    [
+      "Cum îmi mut datele pe un iPhone nou?",
+      "Când configurezi noul iPhone, transferă datele de pe cel vechi sau restaurează backupul lui din iCloud. Sau deschide în aplicație „Configurări”, apoi „Copie de rezervă”, salvează o copie în iCloud Drive și restaureaz-o pe noul iPhone."
+    ],
+    [
+      "Scanarea pozelor a omis o țară",
+      "Pot fi găsite doar pozele cu locul salvat. Dacă ai dat acces doar la anumite poze, aplicația le vede numai pe acelea. Poți adăuga manual orice țară."
+    ],
+    [
+      "Scanarea pozelor a găsit o țară greșită",
+      "O poză primită de la altcineva poate conține locația acelei persoane. Șterge vizita sau corectează-i datele."
+    ],
+    [
+      "Câte țări există?",
+      "Tu alegi: 193, 195 sau toate locurile din listă. Deschide în aplicație „Configurări”, apoi „Țări”. Totalul, procentul și widgeturile urmează alegerea ta."
+    ],
+    [
+      "Cum șterg totul?",
+      "Deschide în aplicație „Configurări”, apoi „Șterge toate datele”. Acțiunea nu poate fi anulată, așa că salvează mai întâi o copie dacă ai putea avea nevoie de ea."
+    ],
+    [
+      "Cât costă?",
+      "Aplicația este gratuită. Nu conține achiziții."
+    ]
+  ]
+}

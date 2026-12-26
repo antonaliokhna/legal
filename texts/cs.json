@@ -1,0 +1,94 @@
+{
+  "language": "Čeština",
+  "direction": "ltr",
+  "app": "Navštívené země: moje mapa",
+  "languages": "Jazyky",
+  "support": "Podpora",
+  "policy": "Zásady ochrany soukromí",
+  "date": "Platí od 26. prosince 2026",
+  "lead": "Aplikace o vás nic neshromažďuje.",
+  "intro": "Vaše země, cesty a poznámky zůstávají ve vašem iPhonu. Není tu žádný účet, žádné reklamy ani sledování a nemáme žádný server, který by mohl vaše data přijímat.",
+  "translation": "Toto je překlad. Pokud se liší od anglického znění, platí anglické znění.",
+  "policy_sections": [
+    [
+      "Fotky",
+      [
+        "Pokud to povolíte, aplikace čte místo a datum vašich fotek a videí, aby vám navrhla země, města a cesty. Děje se to ve vašem iPhonu. Nic se nikam nenahrává a samotné snímky se neotevírají.",
+        "Karta, kterou si uložíte, se objeví ve vaší knihovně fotek. Přístup můžete kdykoli změnit nebo odebrat v Nastavení iPhonu."
+      ]
+    ],
+    [
+      "Ukládání a sdílení",
+      [
+        "Co si uložíte, zůstává ve vašem iPhonu a v zálohách, které si vytvoříte. Soubory a karty opustí aplikaci, jen když je sami odešlete nebo uložíte. Pokud zvolíte iCloud, kopii uchovává Apple podle vlastních zásad ochrany soukromí a my ji otevřít nemůžeme.",
+        "Widgety a oznámení se připravují ve vašem iPhonu. Oznámení jsou nepovinná."
+      ]
+    ],
+    [
+      "Mazání",
+      [
+        "Volba „Vymazat všechna data“ v nastavení aplikace smaže vaše země, cesty a poznámky. Když smažete aplikaci, odstraní se vše, co si do iPhonu uložila. Zálohy a exportované soubory zůstanou, dokud je nesmažete."
+      ]
+    ],
+    [
+      "Třetí strany",
+      [
+        "Aplikace neobsahuje žádné reklamní ani analytické služby. Data o vás neprodáváme ani nesdílíme.",
+        "Apple nám ukazuje souhrnné údaje z App Storu, například počet stažení. Pokud v nastavení iPhonu sdílíte analytická data s vývojáři, může nám Apple posílat také zprávy o pádech aplikace, které vás neidentifikují.",
+        "Tento web neukládá žádné soubory cookie a nepočítá návštěvy. Běží na GitHub Pages a GitHub může podle vlastního prohlášení o ochraně soukromí zaznamenávat technické údaje, například IP adresy."
+      ]
+    ],
+    [
+      "Když nám napíšete",
+      [
+        "Dostaneme vaši e-mailovou adresu a zprávu a použijeme je jen k tomu, abychom vám odpověděli. Zprávu zpracovává náš poskytovatel e-mailu, Google. Napište nám a my vám sdělíme, jaké údaje o vás máme, opravíme je nebo je smažeme."
+      ]
+    ],
+    [
+      "Děti",
+      [
+        "Aplikace neshromažďuje osobní údaje od nikoho, ani od dětí."
+      ]
+    ],
+    [
+      "Změny",
+      [
+        "Pokud aplikace začne s daty zacházet jinak, nejdřív upravíme tuto stránku a její datum."
+      ]
+    ],
+    [
+      "Kontakt",
+      [
+        "Anton Aliokhna"
+      ]
+    ]
+  ],
+  "help_title": "Jak vám můžeme pomoct?",
+  "help_intro": "Napište nám, obvykle odpovídáme do několika dnů. Uveďte, jaký máte iPhone a verzi iOS, pomůže nám to najít příčinu.",
+  "questions": [
+    [
+      "Jak přenesu data do nového iPhonu?",
+      "Při nastavování nového iPhonu přeneste data ze starého nebo obnovte jeho zálohu z iCloudu. Nebo v aplikaci otevřete „Nastavení“ a „Záloha“, uložte kopii na iCloud Drive a na novém iPhonu z ní data obnovte."
+    ],
+    [
+      "Při prohledávání fotek se některá země nenašla",
+      "Najít lze jen fotky s uloženým místem. Pokud jste povolili přístup jen k vybraným fotkám, aplikace vidí pouze ty. Kteroukoli zemi můžete přidat ručně."
+    ],
+    [
+      "Při prohledávání fotek se našla nesprávná země",
+      "Fotka, kterou vám někdo poslal, může obsahovat polohu odesílatele. Návštěvu smažte nebo opravte její data."
+    ],
+    [
+      "Kolik je na světě zemí?",
+      "To si vyberete sami: 193, 195, nebo všechna místa ze seznamu. V aplikaci otevřete „Nastavení“ a „Země“. Podle vaší volby se řídí součet, procenta i widgety."
+    ],
+    [
+      "Jak všechno smažu?",
+      "V aplikaci otevřete „Nastavení“ a „Vymazat všechna data“. Tuto akci nelze vrátit, takže pokud byste data mohli ještě potřebovat, nejdřív si uložte kopii."
+    ],
+    [
+      "Kolik aplikace stojí?",
+      "Aplikace je zdarma. Nejsou v ní žádné nákupy."
+    ]
+  ]
+}
